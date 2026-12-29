@@ -169,22 +169,16 @@ $ sudo npm install -g homebridge-example-plugin@beta
 ```
 
 ### Best Practices
-Consider creating your plugin with the [Homebridge Verified](https://github.com/homebridge/verified) criteria in mind. This will help you to create a plugin that is easy to use and works well with Homebridge.
-You can then submit your plugin to the Homebridge Verified list for review.
-The most up-to-date criteria can be found [here](https://github.com/homebridge/verified#requirements).
-For reference, the current criteria are:
+Keep the [checks for certified plugins](https://github.com/homebridge/plugins/wiki/Certified-by-Homebridge#the-checks) in mind from the start. They help you to make a plugin that is easy to use and works well with Homebridge.
 
-- The plugin must successfully install.
-- The plugin must implement the [Homebridge Plugin Settings GUI](https://github.com/oznu/homebridge-config-ui-x/wiki/Developers:-Plugin-Settings-GUI).
-- The plugin must not start unless it is configured.
-- The plugin must not execute post-install scripts that modify the users' system in any way.
-- The plugin must not contain any analytics or calls that enable you to track the user.
-- The plugin must not throw unhandled exceptions, the plugin must catch and log its own errors.
-- The plugin must be published to npm and the source code available on GitHub.
-  - A GitHub release - with patch notes - should be created for every new version of your plugin.
-- The plugin must run on all [supported LTS versions of Node.js](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js), at the time of writing this is Node.js v16 and v18.
-- The plugin must not require the user to run Homebridge in a TTY or with non-standard startup parameters, even for initial configuration.
-- If the plugin needs to write files to disk (cache, keys, etc.), it must store them inside the Homebridge storage directory.
+### Get Certified by Homebridge
+
+When your plugin is on npm, you can ask for it to be [Certified by Homebridge](https://github.com/homebridge/plugins/wiki/Certified-by-Homebridge). The Homebridge UI shows this to users from v5.31.1, as a green shield. There are two steps:
+
+1. **Automatic checks.** Open a [Get Certified](https://github.com/homebridge/plugins/issues/new?template=5_check-request.yml) request. The checks start by themselves, and you have the result after a few minutes.
+2. **[A friendly look at your code](https://github.com/homebridge/plugins/wiki/Certified-by-Homebridge#a-friendly-look-at-your-code).** When the checks pass, we read the code. Then we certify the plugin, or tell you what we would like to see changed first. This can take a few days.
+
+Is this your first plugin? You are very welcome, and nobody expects it to be perfect. If something is not clear, ask on your request or on the [Homebridge Discord](https://discord.gg/A7nCjbz).
 
 ### Useful Links
 Note these links are here for help but are not supported/verified by the Homebridge team
